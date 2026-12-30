@@ -28,6 +28,9 @@ I designed and developed the theme from scratch for Sitekeya: the storefront lay
 - Reusable block patterns and global styles editable in the WordPress Site Editor
 - Two color styles: the default Cream palette and Blush
 - Self-hosted fonts and translation support
+- Native WooCommerce product reviews with star ratings on shop and category grids and on product pages, with no extra plugin
+- Built-in basic SEO: meta description, canonical URL, Open Graph and Twitter cards, structured data and breadcrumbs; product structured data stays with WooCommerce
+- WooCommerce is the only required plugin; no page builder; 6 months of free support with purchase
 
 ## Related live project
 
